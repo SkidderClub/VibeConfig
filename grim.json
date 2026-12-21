@@ -6006,7 +6006,7 @@
     {
       "id": "shopsaver",
       "name": "Shop Saver",
-      "enabled": true,
+      "enabled": false,
       "keyName": "none",
       "settings": {}
     },
@@ -6435,7 +6435,7 @@
     {
       "id": "cheststealer",
       "name": "Chest Stealer",
-      "enabled": true,
+      "enabled": false,
       "keyName": "key.keyboard.g",
       "settings": {
         "Mode": "Advanced",
@@ -6691,7 +6691,7 @@
     {
       "id": "chatter",
       "name": "Chatter",
-      "enabled": true,
+      "enabled": false,
       "keyName": "none",
       "settings": {
         "Item Switching": "Basic",
@@ -6776,7 +6776,7 @@
   "viaFabricPlusProtocol": "26.3",
   "creator": "PublicLogs6549",
   "createdAt": "2026-12-21 17:48:31",
-  "savedAt": "2026-12-21 17:48:31",
+  "savedAt": "2026-12-21 17:50:50",
   "authors": [
     "PublicLogs6549"
   ],
