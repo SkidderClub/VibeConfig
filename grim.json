@@ -5274,27 +5274,27 @@
       "id": "shieldbreaker",
       "name": "Shield Breaker",
       "enabled": false,
-      "keyName": "none",
+      "keyName": "key.keyboard.r",
       "settings": {
         "Switch Delay (ms)": {
-          "min": 258.0,
-          "max": 383.0
+          "min": 13.0,
+          "max": 19.0
         },
         "First Hit Delay (ms)": {
-          "min": 48.0,
-          "max": 97.0
+          "min": 10.0,
+          "max": 26.0
         },
         "Clicks": {
           "min": 1.0,
-          "max": 3.0
+          "max": 1.0
         },
         "Click Delay (ms)": {
-          "min": 91.0,
-          "max": 169.0
+          "min": 6.0,
+          "max": 29.0
         },
         "Switch Back Delay (ms)": {
-          "min": 119.0,
-          "max": 237.0
+          "min": 45.0,
+          "max": 67.0
         },
         "Item Switching": "Silent",
         "Slot Highlight": true,
@@ -5407,7 +5407,7 @@
       "settings": {
         "Correct Movement": "Silent",
         "Adjust Third Person Model": true,
-        "Raycast": false,
+        "Raycast": true,
         "Smooth Back Rotate": true,
         "Rotate Back Speed": {
           "min": 128.5,
@@ -6721,7 +6721,7 @@
       "name": "Click GUI",
       "keyName": "key.keyboard.right.shift",
       "settings": {
-        "Theme": "N an o",
+        "Theme": "Phantom",
         "Module Sorting": "Alphabetic",
         "Breeze Theme": "Flarial",
         "Primary Color": "#00E0FF",
@@ -6776,7 +6776,7 @@
   "viaFabricPlusProtocol": "26.3",
   "creator": "PublicLogs6549",
   "createdAt": "2026-12-21 17:48:31",
-  "savedAt": "2026-12-21 17:50:50",
+  "savedAt": "2026-12-21 17:58:33",
   "authors": [
     "PublicLogs6549"
   ],
