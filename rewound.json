@@ -15,8 +15,8 @@
       "y": 11,
       "options": {
         "Watermark Outline": "On",
-        "Watermark Details": "Version,FPS,Username",
-        "Watermark Text": "V ib e",
+        "Watermark Details": "Version,Date",
+        "Watermark Text": "Vibe",
         "Watermark Client Name Color Mode": "Fade",
         "Watermark Client Name Color": "#00F8FFFF",
         "Watermark Client Name Fade Color": "#E400FFFF",
@@ -31,6 +31,8 @@
         "Watermark Custom Separator": "·",
         "Watermark Text Shadow": "On"
       },
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "LEFT",
       "verticalAnchor": "TOP"
     },
@@ -82,8 +84,11 @@
         "ArrayList Outline": "Off",
         "ArrayList Primary Color": "#00C3FFFF",
         "ArrayList Secondary Color": "#FF00DDFF",
-        "Array Background": "#101117C0"
+        "Array Background": "#101117C0",
+        "Array Background Tint": "0.3"
       },
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "RIGHT"
     },
     "hud.coordinates": {
@@ -95,6 +100,8 @@
       "options": {
         "Coordinates Outline": "On"
       },
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "LEFT",
       "verticalAnchor": "TOP"
     },
@@ -111,7 +118,9 @@
         "Scoreboard Domain Fade Color": "#00E5FFFF",
         "Scoreboard Domain Speed": "1",
         "Scoreboard Domain Saturation": "0.8"
-      }
+      },
+      "General Size": "On",
+      "General Style": "On"
     },
     "hud.clock": {
       "shown": false,
@@ -141,6 +150,8 @@
         "Clock Numerals": "#F3F7FFFF",
         "Clock Date Color": "#A7B7CAFF"
       },
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "LEFT",
       "verticalAnchor": "TOP"
     },
@@ -150,6 +161,8 @@
       "scale": "100",
       "x": 9,
       "y": 96,
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "LEFT",
       "verticalAnchor": "TOP"
     },
@@ -159,6 +172,8 @@
       "scale": "100",
       "x": 9,
       "y": 111,
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "LEFT",
       "verticalAnchor": "TOP"
     },
@@ -167,7 +182,9 @@
       "theme": "Lavalamp",
       "scale": "100",
       "x": 8,
-      "y": 194
+      "y": 194,
+      "General Size": "On",
+      "General Style": "On"
     },
     "hud.armor": {
       "shown": false,
@@ -178,6 +195,8 @@
       "options": {
         "Armor Display": "Horizontal"
       },
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "RIGHT",
       "verticalAnchor": "BOTTOM"
     },
@@ -186,7 +205,9 @@
       "theme": "Lavalamp",
       "scale": "100",
       "x": 8,
-      "y": 349
+      "y": 349,
+      "General Size": "On",
+      "General Style": "On"
     },
     "hud.health": {
       "shown": true,
@@ -201,6 +222,8 @@
         "Absorption Color": "#FFC857FF",
         "Hide Health When Full": "On"
       },
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "CENTER",
       "verticalAnchor": "CENTER_TOP"
     },
@@ -210,6 +233,8 @@
       "scale": "100",
       "x": 627,
       "y": 404,
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "LEFT",
       "verticalAnchor": "TOP"
     },
@@ -219,6 +244,8 @@
       "scale": "100",
       "x": 9,
       "y": 190,
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "RIGHT",
       "verticalAnchor": "TOP"
     },
@@ -256,7 +283,9 @@
         "Target HUD Particle Count": "14",
         "Target HUD Particle Size": "2",
         "Target HUD Particle Lifetime": "750"
-      }
+      },
+      "General Size": "On",
+      "General Style": "Off"
     },
     "hud.notifications": {
       "shown": true,
@@ -284,6 +313,8 @@
         "Notifications Background Color": "#181D25F8",
         "Notifications Text Color": "#F0F3F8FF"
       },
+      "General Size": "On",
+      "General Style": "On",
       "horizontalAnchor": "RIGHT",
       "verticalAnchor": "BOTTOM"
     },
@@ -293,6 +324,8 @@
       "scale": "100",
       "x": 12,
       "y": 88,
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "RIGHT",
       "verticalAnchor": "BOTTOM"
     },
@@ -311,6 +344,8 @@
         "Ghosts Color": "#9ECFFFFF",
         "Ghosts Opacity": "1"
       },
+      "General Size": "On",
+      "General Style": "On",
       "horizontalAnchor": "LEFT",
       "verticalAnchor": "BOTTOM"
     },
@@ -337,6 +372,8 @@
         "Chat Scrollbar": "On",
         "Chat Infinite Scrolling": "On"
       },
+      "General Size": "On",
+      "General Style": "On",
       "horizontalAnchor": "LEFT",
       "verticalAnchor": "BOTTOM"
     },
@@ -378,6 +415,8 @@
         "Hotbar Rare Rarity": "#4C9DFFFF",
         "Hotbar Epic Rarity": "#BC70EDFF"
       },
+      "General Size": "On",
+      "General Style": "On",
       "horizontalAnchor": "CENTER",
       "verticalAnchor": "BOTTOM"
     },
@@ -414,6 +453,8 @@
         "Custom Health Bar Glow": "On",
         "Custom Health Bar Glow Strength": "0.8"
       },
+      "General Size": "On",
+      "General Style": "On",
       "horizontalAnchor": "CENTER",
       "verticalAnchor": "BOTTOM"
     },
@@ -442,6 +483,8 @@
         "Tab Column Width": "170",
         "Tab Heading": ""
       },
+      "General Size": "On",
+      "General Style": "On",
       "horizontalAnchor": "CENTER",
       "verticalAnchor": "TOP"
     },
@@ -483,6 +526,8 @@
         "Block Counter Animation Duration (ms)": "220",
         "Block Counter Easing": "Smoothstep"
       },
+      "General Size": "On",
+      "General Style": "On",
       "horizontalAnchor": "LEFT",
       "verticalAnchor": "TOP"
     },
@@ -510,7 +555,9 @@
         "Bar BedAura Percentage": "Off",
         "Bar ChestStealer Percentage": "On",
         "Bar Text Color": "#F0F4FFFF"
-      }
+      },
+      "General Size": "On",
+      "General Style": "Off"
     },
     "hud.dynamic_island": {
       "shown": false,
@@ -534,6 +581,8 @@
         "Dynamic Island Easing": "Smoothstep",
         "Dynamic Island Editor Preview": "Idle"
       },
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "CENTER",
       "verticalAnchor": "TOP"
     },
@@ -564,6 +613,8 @@
         "Effects Bar Glow": "On",
         "Effects Bar Glow Strength": "0.8"
       },
+      "General Size": "On",
+      "General Style": "On",
       "verticalAnchor": "EFFECTS"
     },
     "hud.custom_guis": {
@@ -587,6 +638,8 @@
         "Custom GUIs Inventory Scale": "180",
         "Custom GUIs Inventory Highlight": "On"
       },
+      "General Size": "On",
+      "General Style": "On",
       "horizontalAnchor": "LEFT",
       "verticalAnchor": "TOP"
     },
@@ -613,7 +666,9 @@
         "Keystrokes Text Scale": "1",
         "Keystrokes Pressed Background": "#FF00FFA5",
         "Keystrokes Pressed Text": "#FFFFFFFF"
-      }
+      },
+      "General Size": "On",
+      "General Style": "On"
     },
     "hud.radar": {
       "shown": true,
@@ -656,7 +711,9 @@
         "Radar Flame Color": "#FFB853FF",
         "Radar Add Bookmark": "Off",
         "Radar Open History": "Off"
-      }
+      },
+      "General Size": "On",
+      "General Style": "Off"
     },
     "hud.network_graph": {
       "shown": false,
@@ -700,6 +757,8 @@
         "Network Graph Add Bookmark": "Off",
         "Network Graph Open History": "Off"
       },
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "LEFT",
       "verticalAnchor": "TOP"
     },
@@ -745,6 +804,8 @@
         "Kill Feed Add Bookmark": "Off",
         "Kill Feed Open History": "Off"
       },
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "RIGHT",
       "verticalAnchor": "TOP"
     },
@@ -788,6 +849,8 @@
         "Session Timeline Flame Motion": "1",
         "Session Timeline Flame Color": "#FFB853FF"
       },
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "LEFT",
       "verticalAnchor": "BOTTOM"
     },
@@ -833,6 +896,8 @@
         "Candle Add Bookmark": "Off",
         "Candle Open History": "Off"
       },
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "RIGHT",
       "verticalAnchor": "TOP"
     },
@@ -878,6 +943,8 @@
         "Keybind List Add Bookmark": "Off",
         "Keybind List Open History": "Off"
       },
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "LEFT",
       "verticalAnchor": "TOP"
     },
@@ -923,8 +990,20 @@
         "Match Countdowns Add Bookmark": "Off",
         "Match Countdowns Open History": "Off"
       },
+      "General Size": "On",
+      "General Style": "Off",
       "horizontalAnchor": "RIGHT",
       "verticalAnchor": "TOP"
+    },
+    "hud.general": {
+      "Theme": "Lavalamp",
+      "Scale": "100",
+      "Accent": "#79BFFFFF",
+      "Background": "#141B27C4",
+      "Text": "#F0F3F9FF",
+      "Corner Radius": "6",
+      "Text Shadow": "On",
+      "Border": "On"
     }
   },
   "modules": [
@@ -983,16 +1062,16 @@
         "Auto Jump": false,
         "Void Check": true,
         "Draw Radius": true,
-        "Radius Color Mode": "Static",
-        "Radius Color": "#7ACFFF",
-        "Radius Fade Color": "#C078FF",
+        "Radius Color Mode": "Fade",
+        "Radius Color": "#FF00EC",
+        "Radius Fade Color": "#00DBFF",
         "Radius Rotate Speed": 0.25,
-        "Radius Style": "Dotted Line",
+        "Radius Style": "Line",
         "Radius Line Width": 1.5,
         "Radius Dot Size": 6,
         "Radius Marks": 28,
         "Radius Dash (%)": 50,
-        "Radius Glow": false
+        "Radius Glow": true
       }
     },
     {
@@ -3817,7 +3896,7 @@
     {
       "id": "oofarrows",
       "name": "OOF Arrows",
-      "enabled": true,
+      "enabled": false,
       "keyName": "none",
       "settings": {
         "Show": "Players and projectiles",
@@ -3825,7 +3904,7 @@
         "Range": 96,
         "Radius": 90,
         "Placement": "Oval",
-        "Arrow Style": "Arrow",
+        "Arrow Style": "Chevron",
         "Size": 11,
         "Length Scale": 0.9,
         "Width": 0.8,
@@ -4279,7 +4358,8 @@
         "Endstone Fill": "#FFE08A45",
         "View Distance": 256,
         "Fade Alpha At Max": true,
-        "Line Width": 1.5
+        "Line Width": 1.5,
+        "Glow": true
       }
     },
     {
@@ -4348,7 +4428,8 @@
         "Fill Secondary Color": "#00C7FF8B",
         "Break Animation": "Pulse Shatter",
         "Animation Speed": 1,
-        "Through Walls": false
+        "Through Walls": false,
+        "Glow": true
       }
     },
     {
@@ -4380,7 +4461,8 @@
         "Dots": true,
         "Dots Spawn Rate (ms)": 100,
         "Dots Lifetime (ms)": 1500,
-        "Pulse": false
+        "Pulse": false,
+        "N an o Glow": true
       }
     },
     {
@@ -4418,7 +4500,8 @@
         "Entity Trail": true,
         "Fade Out": true,
         "Add Player Velocity": true,
-        "Rainbow": false
+        "Rainbow": false,
+        "N an o Glow": false
       }
     },
     {
@@ -4620,7 +4703,8 @@
         "Cooldown Glow Radius": 5,
         "Cooldown Glow Strength": 0.6,
         "Match Cooldown Color": true,
-        "Cooldown Glow Color": "#70BCFFFF"
+        "Cooldown Glow Color": "#70BCFFFF",
+        "Keep Break Circle Outside Crosshair": true
       }
     },
     {
@@ -4647,7 +4731,8 @@
         "Color": "Rose",
         "Cosmetics": [
           "China Hat",
-          "Trail"
+          "Trail",
+          "Jump Circle"
         ],
         "Primary Color": "#FF00E9FF",
         "Secondary Color": "#00D9FFFF",
@@ -4665,7 +4750,7 @@
         "Trail Length": 6,
         "Trail Width": 0.9,
         "Trail Fade": true,
-        "Jump Circle Only Third Person": true,
+        "Jump Circle Only Third Person": false,
         "Jump Circle Mode": "Pulse",
         "Jump Radius": 1.1,
         "Jump Duration": 1250,
@@ -4702,7 +4787,8 @@
         "Particle Fade Easing": "Smooth",
         "Particle Through Walls": false,
         "Hat Glow": true,
-        "Trail Glow": true
+        "Trail Glow": true,
+        "Jump Glow": true
       }
     },
     {
@@ -4898,7 +4984,7 @@
         "Firefly Color": "#F600FFFF",
         "Firefly Glow": 0.8,
         "Firefly Trail": 0.9,
-        "Firefly Trail Color": "#F900FFFF",
+        "Firefly Trail Color": "#E400FFFF",
         "Fireflies Night Only": true,
         "Moon Size": 1.2,
         "Moon Color": "#D4E3F5FF",
@@ -5476,7 +5562,8 @@
           "max": 0.95
         },
         "Force First Hit In Cooldown Mode": false,
-        "Lockview": false
+        "Lockview": false,
+        "Wait For Critical": "Smart"
       }
     },
     {
@@ -6007,6 +6094,17 @@
       }
     },
     {
+      "id": "clientbrand",
+      "name": "Client Brand",
+      "enabled": true,
+      "keyName": "none",
+      "settings": {
+        "Brand": "Vanilla",
+        "Custom Brand": "Vibe",
+        "Hide Mod List": true
+      }
+    },
+    {
       "id": "shopsaver",
       "name": "Shop Saver",
       "enabled": true,
@@ -6167,7 +6265,17 @@
         },
         "Unsneak Delay": 50,
         "Prevent Double Sneaking": true,
-        "Drag Click": false
+        "Drag Click": false,
+        "Prediction": true,
+        "Prediction Paths": [
+          "Straight",
+          "Diagonal",
+          "Upward"
+        ],
+        "Prediction Length": 64,
+        "Prediction Glow": true,
+        "Prediction Color": "#FA00FCFF",
+        "Prediction Fill (%)": 55
       }
     },
     {
@@ -6270,7 +6378,7 @@
     {
       "id": "inventorymanager",
       "name": "Inventory Manager",
-      "enabled": true,
+      "enabled": false,
       "keyName": "key.keyboard.h",
       "settings": {
         "Mode": "OpenInv",
@@ -6348,7 +6456,9 @@
           "Helmet",
           "Chestplate",
           "Leggings",
-          "Boots"
+          "Boots",
+          "Planks",
+          "Shield"
         ],
         "Material": "Best Available",
         "Start Delay (ms)": {
@@ -6372,7 +6482,7 @@
     {
       "id": "cheststealer",
       "name": "Chest Stealer",
-      "enabled": true,
+      "enabled": false,
       "keyName": "key.keyboard.g",
       "settings": {
         "Mode": "Advanced",
@@ -6708,12 +6818,41 @@
         "Yaw": 0,
         "Pitch": 0
       }
+    },
+    {
+      "id": "lego",
+      "name": "Lego",
+      "enabled": false,
+      "keyName": "none",
+      "settings": {
+        "LEGO HUD": true,
+        "Sounds": true,
+        "Portrait position": "Top right",
+        "Sound Volume": 70,
+        "Pickup Radius": 3.5,
+        "HUD Scale": 1,
+        "Maximum Studs": 160
+      }
+    },
+    {
+      "id": "legocharacterselection",
+      "name": "Lego Character Selection",
+      "enabled": false,
+      "keyName": "none",
+      "settings": {}
+    },
+    {
+      "id": "legobattlepass",
+      "name": "Lego Battle Pass",
+      "enabled": false,
+      "keyName": "none",
+      "settings": {}
     }
   ],
   "viaFabricPlusProtocol": "1.8.x",
   "creator": "PublicLogs6549",
   "createdAt": "2026-12-20 18:38:02",
-  "savedAt": "2026-12-21 17:38:48",
+  "savedAt": "2026-12-23 14:23:39",
   "authors": [
     "PublicLogs6549"
   ],
